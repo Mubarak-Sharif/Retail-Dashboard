@@ -36,6 +36,21 @@ To give business users one place to track sales, profit, and orders, spot trends
 6. Decomposition Tree: root-cause style breakdown of sales
 7. AI Visualization: AI-assisted visuals
 
+## 📈 Growth & Impact (2022–2024)
+
+| Period | Sales Change | Growth |
+|---|---|---|
+| 2022 → 2023 | +$1.78M | **+5.3%** |
+| 2023 → 2024 | +$8.59M | **+24.3%** |
+| 2022 → 2024 | +$10.38M | **+30.9%** |
+
+- Sales grew **30.9%** over three years, with 2024 being the strongest year (**+24.3% YoY**).
+- Actual sales reached **~159% of target**, exceeding it by **$41.8M**.
+- **~19% of orders were returned** (1,284 of 6,694), which is the biggest area for improvement.
+- **North region contributes only 15.9%** of sales versus 31.6% for South, so it has the most room to grow.
+
+**Dashboard Impact:** All of this is visible in one interactive report with slicers by year, month, region, category and segment. Management can see where sales are strong or weak without building manual Excel reports.
+
  📈 Visuals Used
 
 Cards, KPI, Gauge, Line / Column / Bar charts, Treemap, Donut, Ribbon, Waterfall, Azure Map, Decomposition Tree, Funnel, Sparkline Table, Slicers.
