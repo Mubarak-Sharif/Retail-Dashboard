@@ -65,7 +65,6 @@ Cards, KPI, Gauge, Line / Column / Bar charts, Treemap, Donut, Ribbon, Waterfall
 
  ## 🖼️ Screenshots
 
-> Add your dashboard screenshots here  
 > <img width="1312" height="757" alt="Sales overview" src="https://github.com/user-attachments/assets/8443c934-9373-4a29-861c-cb75e7f27f75" />
 
 
